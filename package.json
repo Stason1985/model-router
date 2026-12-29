@@ -1,0 +1,44 @@
+{
+  "name": "model-router-spru",
+  "version": "0.1.0",
+  "description": "Выбирает модель и резерв по лимитам, цене и качеству, когда годовая подписка исчерпана. Только план маршрутизации и лог решения, реальных вызовов моделей нет. Chooses a model and a fallback by limits, cost and quality when a subscription is exhausted. Produces a routing plan and decision log only, it never calls models.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "model router",
+    "fallback",
+    "rate limit",
+    "маршрутизация",
+    "модели",
+    "провайдеры",
+    "routing",
+    "mcp",
+    "agent-skills",
+    "claude-code",
+    "offline",
+    "russian"
+  ],
+  "author": "Spru <szhmi@pm.me>",
+  "homepage": "https://spru-skills-mcp.spru.run/mcp/model-router/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stason1985/model-router.git"
+  },
+  "files": [
+    "skills/",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "INSTALL.md",
+    "server.json",
+    "examples/"
+  ],
+  "bin": {
+    "model-router-spru": "skills/model-router/scripts/model_router.py"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "mcpName": "io.github.Stason1985/model-router"
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Stason1985/model-router",
+  "description": "Выбирает модель и резерв по лимитам, цене и качеству, когда годовая подписка исчерпана. Только план маршрутизации и лог решения, реальных вызовов моделей нет. Chooses a model and a fallback by limits, cost and quality when a subscription is exhausted. Produces a routing plan and decision log only, it never calls models.",
+  "version": "0.1.0",
+  "websiteUrl": "https://spru-skills-mcp.spru.run/mcp/model-router/mcp",
+  "title": "Model Router — выбор модели и резерв",
+  "repository": {
+    "url": "https://github.com/Stason1985/model-router",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "model-router-spru",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "npx",
+      "environmentVariables": []
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://spru-skills-mcp.spru.run/mcp/model-router/mcp"
+    }
+  ]
+}

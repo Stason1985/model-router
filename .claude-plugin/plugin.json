@@ -1,0 +1,23 @@
+{
+  "name": "model-router",
+  "version": "0.1.0",
+  "description": "Выбирает модель и резерв по лимитам, цене и качеству, когда годовая подписка исчерпана. Только план маршрутизации и лог решения, реальных вызовов моделей нет. Chooses a model and a fallback by limits, cost and quality when a subscription is exhausted. Produces a routing plan and decision log only, it never calls models.",
+  "author": {
+    "name": "Stas Shakun",
+    "email": "szhmi@pm.me"
+  },
+  "homepage": "https://github.com/Stason1985/model-router",
+  "license": "MIT",
+  "keywords": [
+    "model router",
+    "fallback",
+    "rate limit",
+    "маршрутизация",
+    "модели",
+    "провайдеры",
+    "routing"
+  ],
+  "skills": [
+    "./skills/model-router"
+  ]
+}
